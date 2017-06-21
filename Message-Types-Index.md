@@ -13,3 +13,10 @@ This page is an index of `message.type` identifiers and what they get used for, 
 | 5101 | crafting status updates after a crafting action is executed (progress, quality, state...) |
 | D300 | marketboard info (prices, qty, retainer name...) |
 | EC00 | status sync (id, stack, duration, from who) |
+
+# New in StormBlood
+Following types are found in StormBlood:
+
+| ID | Use Case |
+-----|-----------
+| F100 | action - payload contains a main action and a list of effects inflicted, same as `4601` with minor changes |
