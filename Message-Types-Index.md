@@ -20,3 +20,4 @@ Following types are found in StormBlood:
 | ID | Use Case |
 -----|-----------
 | F100 | action - payload contains a main action and a list of effects inflicted, same as `4601` with minor changes |
+| F400 | action list - replaces `4701`, a list(8 max) of actions like `F100` with a list of corresponding targets appended after the actions |
