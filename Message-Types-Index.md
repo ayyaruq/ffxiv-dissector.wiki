@@ -4,9 +4,9 @@ It may be that the high byte is used for type processor identification and the l
 
 | Low Byte | Query Type |
 -----------|-------------
-| 00 | informational |
-| 01 | get |
-| 02 | set |
+| 00 | push from server |
+| 01 | get from server |
+| 02 | set on server|
 
 Below is the actual type index, once more is discovered it may be worth splitting into categories:
 
