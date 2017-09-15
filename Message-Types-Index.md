@@ -1,5 +1,13 @@
 This page is an index of `message.type` identifiers and what they get used for, let's try to keep it up to date to simplify message level dissecting. The IDs in the list have their `0x1400` prefix removed since it appears to be static, although this could be an incorrect assumption.
 
+It may be that the high byte is used for type processor identification and the low byte for the query type, possibly something like the following:
+
+| Low Byte | Query Type |
+-----------|-------------
+| 00 | informational |
+| 01 | get |
+| 02 | set |
+
 | ID | Use Case |
 -----|-----------
 | 0801 | ??? |
