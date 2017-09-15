@@ -8,6 +8,8 @@ It may be that the high byte is used for type processor identification and the l
 | 01 | get |
 | 02 | set |
 
+Below is the actual type index, once more is discovered it may be worth splitting into categories:
+
 | ID | Use Case |
 -----|-----------
 | 0801 | ??? |
